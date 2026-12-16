@@ -47,5 +47,19 @@ export const JUEGOS = [
       "Palabra única válida suma 10 puntos; palabra repetida con otro jugador suma 5 puntos.",
       "El sistema verifica automáticamente letra y diccionario, y permite anular palabras dudosas en grupo."
     ]
+  },
+  {
+    id: "generala",
+    titulo: "Generala",
+    icono: "🎲",
+    badge: "2 a 6 Jugadores",
+    ruta: "https://luismarianolozano-star.github.io/generala/",
+    resumen: "Tirá los 5 dados hasta 3 veces por turno, guardá los que te sirvan y completá la planilla.",
+    reglas: [
+      "Tenés hasta 3 tiros por turno; después del primer tiro podés tocar dados para dejarlos guardados.",
+      "Si sacás Escalera (20), Full (30) o Poker (40) en el primer tiro, sumás +5 puntos de Servida.",
+      "Si sacás Generala Servida en el primer tiro, ganás la partida automáticamente.",
+      "Si no formás jugada, podés anotar en números (1 al 6) o tachar una categoría en 0 puntos."
+    ]
   }
 ];
