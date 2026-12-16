@@ -25,7 +25,7 @@ export const JUEGOS = [
     titulo: "Escoba de 15",
     icono: "🧹",
     badge: "2 a 4 Jugadores • 2v2",
-    ruta: "https://luismarianolozano-star.github.io/tutti-fruti/",
+    ruta: "https://luismarianolozano-star.github.io/ESCOBA-15/",
     resumen: "Sumá 15 exactos combinando una carta de tu mano con las del paño y barré la mesa.",
     reglas: [
       "Las cartas del 1 al 7 valen su número; Sota (10) vale 8, Caballo (11) vale 9 y Rey (12) vale 10.",
