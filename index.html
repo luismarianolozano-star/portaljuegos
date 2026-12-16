@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sala de Juegos P2P</title>
+  <link rel="stylesheet" href="./css/portal.css" />
+</head>
+<body>
+  <main class="portal-contenedor">
+    <!-- Barra superior con botón de información del creador -->
+    <header class="portal-header">
+      <div>
+        <h1>🎲 Sala de Juegos P2P</h1>
+        <p class="subtitulo">Jugá con amigos en tu Wi-Fi • Celular o PC</p>
+      </div>
+      <button id="btn-info-autor" class="btn-icono-autor" title="Información del creador">
+        👤
+      </button>
+    </header>
+
+    <!-- Grilla de tarjetas de juegos -->
+    <section id="grilla-juegos" class="grilla-juegos"></section>
+  </main>
+
+  <!-- MODAL 1: RESUMEN Y REGLAS DEL JUEGO ELEGIDO -->
+  <div id="modal-juego" class="modal-fondo oculto">
+    <div class="modal-tarjeta">
+      <button id="cerrar-modal-juego" class="btn-cerrar">✕</button>
+      <div class="modal-cabecera">
+        <span id="modal-icono" class="icono-grande">⚔️</span>
+        <div>
+          <h2 id="modal-titulo">Truco Argentino</h2>
+          <span id="modal-badge" class="pill-dorada">2 a 6 Jugadores</span>
+        </div>
+      </div>
+
+      <p id="modal-resumen" class="texto-resumen"></p>
+
+      <div class="caja-reglas">
+        <h4>¿Cómo se juega?</h4>
+        <ul id="modal-reglas"></ul>
+      </div>
+
+      <a id="btn-entrar-juego" href="#" class="btn-jugar-ahora">🎮 ¡Entrar a Jugar!</a>
+    </div>
+  </div>
+
+  <!-- MODAL 2: INFORMACIÓN DEL CREADOR -->
+  <div id="modal-autor" class="modal-fondo oculto">
+    <div class="modal-tarjeta">
+      <button id="cerrar-modal-autor" class="btn-cerrar">✕</button>
+      <div class="autor-perfil">
+        <div class="autor-avatar">👨‍💻</div>
+        <h2 id="autor-nombre">Luis</h2>
+        <span id="autor-rol" class="pill-dorada">Desarrollador</span>
+      </div>
+      <p id="autor-desc" class="texto-resumen"></p>
+      <div class="tecnologias-box">
+        <span>HTML5</span>
+        <span>CSS Modular</span>
+        <span>JavaScript ES6</span>
+        <span>WebRTC / PeerJS</span>
+      </div>
+      <small id="autor-anio" class="pie-autor"></small>
+    </div>
+  </div>
+
+  <script type="module" src="./js/portal.js"></script>
+</body>
+</html>

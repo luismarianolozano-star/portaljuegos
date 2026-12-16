@@ -1,0 +1,285 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at top, #17462f 0%, #091c13 100%);
+  color: #f8fafc;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 20px 16px;
+}
+
+.portal-contenedor {
+  width: 100%;
+  max-width: 520px;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.portal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(10, 28, 19, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 16px 18px;
+  border-radius: 18px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+}
+
+.portal-header h1 {
+  font-size: 1.45rem;
+  color: #facc15;
+}
+
+.subtitulo {
+  font-size: 0.82rem;
+  color: #a7f3d0;
+  margin-top: 3px;
+}
+
+.btn-icono-autor {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  border: 2px solid #eab308;
+  background: rgba(234, 179, 8, 0.15);
+  font-size: 1.4rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.15s, background 0.2s;
+  flex-shrink: 0;
+}
+
+.btn-icono-autor:hover {
+  transform: scale(1.08);
+  background: rgba(234, 179, 8, 0.3);
+}
+
+/* Tarjetas de Juegos */
+.grilla-juegos {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.card-juego {
+  background: linear-gradient(145deg, rgba(22, 62, 42, 0.95) 0%, rgba(12, 36, 24, 0.98) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 18px;
+  padding: 18px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  cursor: pointer;
+  transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+}
+
+.card-juego:hover {
+  transform: translateY(-4px);
+  border-color: #facc15;
+  box-shadow: 0 12px 28px rgba(250, 204, 21, 0.2);
+}
+
+.card-icono {
+  width: 62px;
+  height: 62px;
+  border-radius: 16px;
+  background: rgba(0, 0, 0, 0.35);
+  border: 1px solid rgba(250, 204, 21, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.1rem;
+  flex-shrink: 0;
+}
+
+.card-info {
+  flex: 1;
+}
+
+.card-info h3 {
+  font-size: 1.15rem;
+  color: #fff;
+  margin-bottom: 4px;
+}
+
+.card-info p {
+  font-size: 0.82rem;
+  color: #cbd5e1;
+  line-height: 1.35;
+  margin-bottom: 8px;
+}
+
+.pill-dorada {
+  display: inline-block;
+  background: rgba(250, 204, 21, 0.18);
+  color: #fde047;
+  padding: 3px 10px;
+  border-radius: 99px;
+  font-size: 0.72rem;
+  font-weight: 800;
+}
+
+.card-flecha {
+  font-size: 1.2rem;
+  color: #facc15;
+  font-weight: 900;
+}
+
+/* Modales */
+.oculto {
+  display: none !important;
+}
+
+.modal-fondo {
+  position: fixed;
+  inset: 0;
+  background: rgba(4, 14, 9, 0.88);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  z-index: 50;
+}
+
+.modal-tarjeta {
+  position: relative;
+  width: 100%;
+  max-width: 440px;
+  background: #123624;
+  border: 2px solid #eab308;
+  border-radius: 20px;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.7);
+  animation: aparecer 0.2s ease-out;
+}
+
+@keyframes aparecer {
+  from { transform: scale(0.92); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.btn-cerrar {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.modal-cabecera {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.icono-grande {
+  font-size: 2.8rem;
+}
+
+.modal-cabecera h2 {
+  font-size: 1.4rem;
+  color: #facc15;
+}
+
+.texto-resumen {
+  font-size: 0.9rem;
+  color: #e2e8f0;
+  line-height: 1.45;
+}
+
+.caja-reglas {
+  background: rgba(0, 0, 0, 0.35);
+  border-radius: 12px;
+  padding: 12px 14px;
+}
+
+.caja-reglas h4 {
+  font-size: 0.85rem;
+  color: #fde047;
+  margin-bottom: 8px;
+}
+
+.caja-reglas ul {
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.82rem;
+  color: #cbd5e1;
+}
+
+.btn-jugar-ahora {
+  display: block;
+  text-align: center;
+  text-decoration: none;
+  background: #eab308;
+  color: #0f172a;
+  padding: 14px;
+  border-radius: 12px;
+  font-weight: 900;
+  font-size: 1rem;
+  margin-top: 4px;
+}
+
+/* Perfil del Autor */
+.autor-perfil {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  text-align: center;
+}
+
+.autor-avatar {
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  background: rgba(250, 204, 21, 0.15);
+  border: 2px solid #facc15;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.2rem;
+}
+
+.tecnologias-box {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+}
+
+.tecnologias-box span {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 4px 10px;
+  border-radius: 8px;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.pie-autor {
+  text-align: center;
+  color: #94a3b8;
+  font-size: 0.75rem;
+}
