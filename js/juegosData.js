@@ -61,5 +61,19 @@ export const JUEGOS = [
       "Si sacás Generala Servida en el primer tiro, ganás la partida automáticamente.",
       "Si no formás jugada, podés anotar en números (1 al 6) o tachar una categoría en 0 puntos."
     ]
+  },
+  {
+    id: "chinchon",
+    titulo: "Chinchón",
+    icono: "🃏",
+    badge: "2 a 6 Jugadores",
+    ruta: "https://luismarianolozano-star.github.io/chinchon/",
+    resumen: "Formá piernas y escaleras con tus 7 cartas, cortá con 5 puntos o menos, o ganá directo con Chinchón.",
+    reglas: [
+      "En cada turno robás una carta del mazo o del pozo de descarte y luego tirás una.",
+      "Ligá grupos de 3 o 4 cartas del mismo número (piernas) o consecutivas del mismo palo (escaleras).",
+      "Podés cortar cuando tus cartas sueltas sumen 5 puntos o menos; si ligás las 7 sin Chinchón restás -10 puntos.",
+      "Si ligás las 7 cartas seguidas del mismo palo hacés Chinchón y ganás el partido al instante."
+    ]
   }
 ];
