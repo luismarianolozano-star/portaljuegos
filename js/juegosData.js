@@ -118,7 +118,36 @@ export const JUEGOS = [
       "Podés arriesgar la palabra completa en tu turno para sumar +15 puntos (pero errar suma 2 errores).",
       "Al 6º error se completa el dibujo y el Pensador gana +15 puntos."
     ]
+  },
+    {
+    id: "topo",
+    titulo: "¿Quién es el Impostor?",
+    icono: "🕵️",
+    badge: "3 a 10 Jugadores",
+    ruta: "https://luismarianolozano-star.github.io/impostor/",
+    resumen: "Todos reciben la misma palabra secreta menos El Topo. ¡Den pistas y descubran quién miente!",
+    reglas: [
+      "Cada jugador mira su rol secreto en su celular (tocando la tarjeta para abrir y cerrar).",
+      "Por turnos dicen en voz alta una palabra relacionada sin regalar la palabra secreta.",
+      "El Topo no sabe la palabra y debe disimular escuchando a los demás.",
+      "Al terminar la ronda votan en secreto en sus teléfonos quién es el infiltrado."
+    ]
+  },
+  {
+    id: "ludo",
+    titulo: "Ludo Clásico",
+    icono: "🎲",
+    badge: "2 a 4 Jugadores",
+    ruta: "https://luismarianolozano-star.github.io/ludo/",
+    resumen: "Llevá tus 4 fichas desde la base hasta la meta central antes que tus rivales.",
+    reglas: [
+      "Sacá un 6 para sacar una ficha de la base y ganar un tiro extra.",
+      "Si caés sobre una ficha rival fuera de una estrella segura, la comés y vuelve a su base.",
+      "Comer una ficha o meter una en la meta también te da un tiro extra.",
+      "Gana el primero en llevar sus 4 fichas al centro."
+    ]
   }
 
 
 ];
+
