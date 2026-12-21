@@ -5,6 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Sala de Juegos P2P</title>
   <link rel="stylesheet" href="./css/portal.css" />
+   <link rel="manifest" href="./manifest.json" />
+  <meta name="theme-color" content="#17462f" />
+  <link rel="apple-touch-icon" href="./icono.png" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
 </head>
 <body>
   <main class="portal-contenedor">
@@ -67,5 +71,10 @@
   </div>
 
   <script type="module" src="./js/portal.js"></script>
+  <script>
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.register("./sw.js");
+    }
+  </script>
 </body>
 </html>

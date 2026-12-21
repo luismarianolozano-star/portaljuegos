@@ -1,0 +1,19 @@
+{
+  "name": "Sala de Juegos P2P",
+  "short_name": "Juegos P2P",
+  "description": "Truco, Escoba, Tutti Frutti, Generala, Chinchón, UNO, Batalla Naval y Ahorcado por Wi-Fi",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#091c13",
+  "theme_color": "#17462f",
+  "icons": [
+    {
+      "src": "./icono.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
