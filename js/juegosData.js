@@ -48,7 +48,7 @@ export const JUEGOS = [
       "El sistema verifica automáticamente letra y diccionario, y permite anular palabras dudosas en grupo."
     ]
   },
-  {
+   {
     id: "generala",
     titulo: "Generala",
     icono: "🎲",
@@ -75,5 +75,50 @@ export const JUEGOS = [
       "Podés cortar cuando tus cartas sueltas sumen 5 puntos o menos; si ligás las 7 sin Chinchón restás -10 puntos.",
       "Si ligás las 7 cartas seguidas del mismo palo hacés Chinchón y ganás el partido al instante."
     ]
+  },
+
+    {
+    id: "uno",
+    titulo: "UNO Multijugador",
+    icono: "🌈",
+    badge: "2 a 8 Jugadores • 500 Pts",
+    ruta: "https://luismarianolozano-star.github.io/UNO/",
+    resumen: "Descartá todas tus cartas por color o número, tirá +2 y +4, y no te olvides de gritar ¡UNO!",
+    reglas: [
+      "Jugá una carta que coincida en color, número o símbolo con la del pozo.",
+      "Antes de tirar tu anteúltima carta tocá '¡Gritar UNO!' o recibirás 2 cartas de penalización.",
+      "Al quedarte sin cartas sumás los puntos de las manos rivales (20 las especiales, 50 los comodines).",
+      "Gana la partida el primero en alcanzar los 500 puntos."
+    ]
+  },
+  {
+    id: "naval",
+    titulo: "Batalla Naval",
+    icono: "🚢",
+    badge: "1 vs 1 • Tablero 10x10",
+    ruta: "https://luismarianolozano-star.github.io/batallaNaval/",
+    resumen: "Ubicá tus 5 barcos en secreto sin que se toquen y hundí la flota enemiga disparando por coordenadas.",
+    reglas: [
+      "Acomodá tus 5 barcos (de 2 a 5 casillas) dejando al menos 1 casilla de agua entre ellos.",
+      "En tu turno tocá una coordenada del radar enemigo para disparar.",
+      "Si hacés impacto ('Tocado' o 'Hundido'), volvés a disparar en el mismo turno.",
+      "Gana el primero en hundir los 5 barcos del oponente."
+    ]
+  },
+  {
+    id: "ahorcado",
+    titulo: "Ahorcado",
+    icono: "🪢",
+    badge: "2 a 8 Jugadores",
+    ruta: "https://luismarianolozano-star.github.io/ahorcado/",
+    resumen: "Pensá una palabra secreta (o generá una de Internet por categoría) y desafiá a los demás antes de los 6 errores.",
+    reglas: [
+      "Por turnos, un jugador escribe una palabra secreta o la genera al azar por categoría.",
+      "Los demás van tocando letras del teclado táctil; si aciertan siguen jugando.",
+      "Podés arriesgar la palabra completa en tu turno para sumar +15 puntos (pero errar suma 2 errores).",
+      "Al 6º error se completa el dibujo y el Pensador gana +15 puntos."
+    ]
   }
+
+
 ];
